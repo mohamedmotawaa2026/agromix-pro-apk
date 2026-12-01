@@ -1,0 +1,81 @@
+name: Build & Publish AgroMix Pro APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Extract Latest Project ZIP
+        id: prep
+        run: |
+          ZIP_FILE=$(ls -1 *.zip | sort -V | tail -n 1)
+          if [ -z "$ZIP_FILE" ]; then
+            echo "No ZIP file found!"
+            exit 1
+          fi
+          echo "Extracting: $ZIP_FILE"
+          rm -rf build_src
+          mkdir -p build_src
+          unzip -o "$ZIP_FILE" -d build_src
+          PROJ_DIR=$(dirname "$(find build_src -name "settings.gradle.kts" | head -n 1)")
+          echo "proj_dir=$PROJ_DIR" >> "$GITHUB_OUTPUT"
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Setup Gradle 8.7
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Extract App Version
+        id: ver
+        run: |
+          VERSION=$(grep -oP 'versionName\s*=\s*"\K[^"]+' "${{ steps.prep.outputs.proj_dir }}/app/build.gradle.kts" | head -n 1)
+          if [ -z "$VERSION" ]; then VERSION="2.4.0"; fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Build Signed Release APK
+        working-directory: ${{ steps.prep.outputs.proj_dir }}
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Prepare Release APK
+        run: |
+          mkdir -p release_apk
+          cp "${{ steps.prep.outputs.proj_dir }}/app/build/outputs/apk/release/app-release.apk" "release_apk/AgroMixPro-v${{ steps.ver.outputs.version }}.apk"
+
+      - name: Upload APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AgroMixPro-v${{ steps.ver.outputs.version }}-APK
+          path: release_apk/AgroMixPro-v${{ steps.ver.outputs.version }}.apk
+          retention-days: 30
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v${{ steps.ver.outputs.version }}"
+          APK_FILE="release_apk/AgroMixPro-${TAG}.apk"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "$APK_FILE" --clobber
+          else
+            gh release create "$TAG" "$APK_FILE" \
+              --title "AgroMix Pro ${TAG}" \
+              --notes "إصدار جاهز للتحديث التلقائي (${TAG})." \
+              --latest
+          fi
