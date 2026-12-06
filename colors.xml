@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#0D6E4B</color>
+    <color name="primary_dark">#084C34</color>
+    <color name="accent_gold">#D97706</color>
+    <color name="bg_light">#F3F7F5</color>
+</resources>

@@ -1,0 +1,2396 @@
+{
+  "version": "6.7.0",
+  "updatedAt": "2026-12-02",
+  "source": "AgroMix Pro Official Agricultural Active Ingredients Directory",
+  "portals": [
+    {
+      "id": "apc",
+      "name": "لجنة المبيدات المصرية (APC)",
+      "short": "APC مصر",
+      "url": "http://www.apc.gov.eg/ar/",
+      "desc": "الموقع الرسمي للجنة مبيدات الآفات الزراعية بوزارة الزراعة المصرية"
+    },
+    {
+      "id": "irac",
+      "name": "لجنة مقاومة الحشريات (IRAC)",
+      "short": "IRAC",
+      "url": "https://irac-online.org/modes-of-action/",
+      "desc": "التصنيف العالمي الرسمي لمجموعات تأثير المبيدات الحشرية والأكاروسية"
+    },
+    {
+      "id": "frac",
+      "name": "لجنة مقاومة الفطريات (FRAC)",
+      "short": "FRAC",
+      "url": "https://www.frac.info/",
+      "desc": "التصنيف العالمي الرسمي لمجموعات تأثير المبيدات الفطرية والبكتيرية"
+    },
+    {
+      "id": "eu",
+      "name": "قاعدة المبيدات الأوروبية (EU)",
+      "short": "EU DB",
+      "url": "https://ec.europa.eu/food/plant/pesticides/eu-pesticides-database/start/screen/active-substances",
+      "desc": "حالة الاعتماد والحدود القصوى للمتبقيات (MRLs) في الاتحاد الأوروبي"
+    },
+    {
+      "id": "ppdb",
+      "name": "قاعدة خصائص المبيدات (PPDB)",
+      "short": "PPDB",
+      "url": "https://sitem.herts.ac.uk/aeru/ppdb/en/atoz.htm",
+      "desc": "جامعة هيرتفوردشاير — الخواص الكيميائية والسمّية والأمان البيئي"
+    },
+    {
+      "id": "pubchem",
+      "name": "بطاقات PubChem الرسمية (NIH)",
+      "short": "PubChem",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/",
+      "desc": "المكتبة الوطنية الأمريكية للطب — التركيب الكيميائي والصيغ الجزيئية"
+    },
+    {
+      "id": "fao",
+      "name": "دليل الفاو والكودكس (FAO/Codex)",
+      "short": "FAO/Codex",
+      "url": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/dbs/pestres/pesticides/en/",
+      "desc": "الحدود الدولية لمتبقيات المبيدات للمحاصيل التصديرية"
+    },
+    {
+      "id": "eppo",
+      "name": "قاعدة الآفات العالمية (EPPO)",
+      "short": "EPPO",
+      "url": "https://gd.eppo.int/",
+      "desc": "المنظمة الأوروبية والمتوسطية لوقاية النبات — تشخيص الآفات والأمراض"
+    }
+  ],
+  "pests": [
+    {
+      "id": "p_thrips",
+      "cat": "insect",
+      "name": "التربس (تربس البصل والثوم والخضر)",
+      "sci": "Thrips tabaci / Frankliniella occidentalis",
+      "crops": [
+        "garlic_onion",
+        "potato",
+        "tomato_pepper",
+        "legume",
+        "cucurbit",
+        "strawberry",
+        "field",
+        "medicinal"
+      ],
+      "cropNames": "الثوم، البصل، البطاطس، الطماطم، الفلفل، البسلة، الفاصوليا، الفراولة، القطن",
+      "symptoms": "تبقعات فضية لامعة على الأوراق والقلوب الداخلية مع تجعد وتشوه القمة النامية ونقل فيروس التبقع الذبولي.",
+      "resistanceTip": "دوّر بين IRAC-5 و IRAC-6 و IRAC-4A مع مادة ناشرة سيليكونية (أورجانوسيليكون) ورش في الصباح الباكر أو الغروب.",
+      "actives": [
+        {
+          "ar": "سبينيتورام",
+          "en": "Spinetoram",
+          "moa": "IRAC-5",
+          "role": "ملامسة ومعدي فائق",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_spinet"
+        },
+        {
+          "ar": "سبينوساد",
+          "en": "Spinosad",
+          "moa": "IRAC-5",
+          "role": "حيوي بالملامسة",
+          "rate": "30 سم³/100ل",
+          "mixId": "i_spino"
+        },
+        {
+          "ar": "أبامكتين",
+          "en": "Abamectin",
+          "moa": "IRAC-6",
+          "role": "عبر الورقة ومعدي",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_abam"
+        },
+        {
+          "ar": "كلورفينابير",
+          "en": "Chlorfenapyr",
+          "moa": "IRAC-13",
+          "role": "معدي وبالملامسة",
+          "rate": "50 سم³/100ل",
+          "mixId": "c_chlorf"
+        },
+        {
+          "ar": "إيميداكلوبريد",
+          "en": "Imidacloprid",
+          "moa": "IRAC-4A",
+          "role": "جهازي (وقائي مبكر)",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_imida"
+        }
+      ]
+    },
+    {
+      "id": "p_whitefly",
+      "cat": "insect",
+      "name": "الذبابة البيضاء",
+      "sci": "Bemisia tabaci / Trialeurodes vaporariorum",
+      "crops": [
+        "tomato_pepper",
+        "cucurbit",
+        "potato",
+        "legume",
+        "field",
+        "orchard"
+      ],
+      "cropNames": "الطماطم، الخيار، الكوسة، الفلفل، البطاطس، الفاصوليا، القطن",
+      "symptoms": "تجمع حشرات بيضاء صغيرة أسفل الأوراق، ندوة عسلية، عفن هبابي، ونقل فيروس تجعد واصفرار الأوراق (TYLCV).",
+      "resistanceTip": "ادمج مانع فقس (بيريبروكسيفين IRAC-7C) أو جهازي ثنائي الاتجاه (سبيروتترامات IRAC-23) بالتبادل مع IRAC-4A و IRAC-29.",
+      "actives": [
+        {
+          "ar": "سبيروتترامات",
+          "en": "Spirotetramat",
+          "moa": "IRAC-23",
+          "role": "جهازي ثنائي للحوريات",
+          "rate": "60 سم³/100ل",
+          "mixId": "i_spirot"
+        },
+        {
+          "ar": "بيريبروكسيفين",
+          "en": "Pyriproxyfen",
+          "moa": "IRAC-7C",
+          "role": "معقم بيض وحوريات",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_pyrip"
+        },
+        {
+          "ar": "فلونيكاميد",
+          "en": "Flonicamid",
+          "moa": "IRAC-29",
+          "role": "موقف تغذية فوري",
+          "rate": "30 جم/100ل",
+          "mixId": "i_flonic"
+        },
+        {
+          "ar": "دينوتيفوران",
+          "en": "Dinotefuran",
+          "moa": "IRAC-4A",
+          "role": "جهازي سريع الصدمة",
+          "rate": "50 جم/100ل",
+          "mixId": "i_dinot"
+        },
+        {
+          "ar": "ديافينثيورون",
+          "en": "Diafenthiuron",
+          "moa": "IRAC-12A",
+          "role": "بالملامسة والحوريات",
+          "rate": "100 سم³/100ل",
+          "mixId": "i_diafen"
+        },
+        {
+          "ar": "أسيتامبريد",
+          "en": "Acetamiprid",
+          "moa": "IRAC-4A",
+          "role": "جهازي",
+          "rate": "50 جم/100ل",
+          "mixId": "i_aceta"
+        }
+      ]
+    },
+    {
+      "id": "p_aphids",
+      "cat": "insect",
+      "name": "المنّ (منّ البطاطس والبقوليات والقمح والخضر)",
+      "sci": "Myzus persicae / Aphis gossypii / Aphis craccivora",
+      "crops": [
+        "potato",
+        "legume",
+        "tomato_pepper",
+        "cucurbit",
+        "field",
+        "sugarbeet",
+        "orchard",
+        "medicinal"
+      ],
+      "cropNames": "البطاطس، البسلة، الفاصوليا، الفول، القمح، بنجر السكر، الخيار، الفلفل، الموالح",
+      "symptoms": "التفاف الأوراق الحديثة للأسفل، إفراز ندوة عسلية لزجة، ونقل سريع للفيروسات النباتية (PVY/PLRV).",
+      "resistanceTip": "في تقاوي البطاطس ابدأ مبكراً بالتبادل بين فلونيكاميد (IRAC-29) وسبيروتترامات (IRAC-23) والنيونيكوتينويد (IRAC-4A).",
+      "actives": [
+        {
+          "ar": "فلونيكاميد",
+          "en": "Flonicamid",
+          "moa": "IRAC-29",
+          "role": "متخصص للمن (آمن للمفترسات)",
+          "rate": "30 جم/100ل",
+          "mixId": "i_flonic"
+        },
+        {
+          "ar": "ثياميثوكسام",
+          "en": "Thiamethoxam",
+          "moa": "IRAC-4A",
+          "role": "جهازي سريع",
+          "rate": "40 جم/100ل",
+          "mixId": "i_thiam"
+        },
+        {
+          "ar": "إيميداكلوبريد",
+          "en": "Imidacloprid",
+          "moa": "IRAC-4A",
+          "role": "جهازي طويل المفعول",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_imida"
+        },
+        {
+          "ar": "أسيتامبريد",
+          "en": "Acetamiprid",
+          "moa": "IRAC-4A",
+          "role": "جهازي لطيف",
+          "rate": "50 جم/100ل",
+          "mixId": "i_aceta"
+        },
+        {
+          "ar": "سبيروتترامات",
+          "en": "Spirotetramat",
+          "moa": "IRAC-23",
+          "role": "جهازي صاعد وهابط",
+          "rate": "60 سم³/100ل",
+          "mixId": "i_spirot"
+        }
+      ]
+    },
+    {
+      "id": "p_tuta",
+      "cat": "insect",
+      "name": "توتا أبسليوتا (حافرة أوراق وثمار الطماطم)",
+      "sci": "Tuta absoluta",
+      "crops": [
+        "tomato_pepper",
+        "potato"
+      ],
+      "cropNames": "الطماطم، البطاطس، الباذنجان",
+      "symptoms": "أنفاق عريضة شفافة داخل الأوراق مع براز أسود، وثقوب داخل الثمار والسيقان الغضة.",
+      "resistanceTip": "لا تكرر نفس المجموعة مرتين متتاليتين؛ دوّر بين IRAC-28 و IRAC-6 و IRAC-5 و IRAC-22A مع مصائد فرمون.",
+      "actives": [
+        {
+          "ar": "كلورانترانيليبرول",
+          "en": "Chlorantraniliprole",
+          "moa": "IRAC-28",
+          "role": "جهازي موضعي طويل المفعول",
+          "rate": "25 سم³/100ل",
+          "mixId": "i_corag"
+        },
+        {
+          "ar": "إيمامكتين بنزوات",
+          "en": "Emamectin benzoate",
+          "moa": "IRAC-6",
+          "role": "عبر الورقة فائق لليرقات",
+          "rate": "30 جم/100ل",
+          "mixId": "i_emam"
+        },
+        {
+          "ar": "سبينيتورام",
+          "en": "Spinetoram",
+          "moa": "IRAC-5",
+          "role": "سريع على اليرقات",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_spinet"
+        },
+        {
+          "ar": "إندوكساكارب",
+          "en": "Indoxacarb",
+          "moa": "IRAC-22A",
+          "role": "معدي وبالملامسة",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_indox"
+        },
+        {
+          "ar": "لوفينورون",
+          "en": "Lufenuron",
+          "moa": "IRAC-15",
+          "role": "مانع انسلاخ للبيض والفقس",
+          "rate": "80 سم³/100ل",
+          "mixId": "i_lufen"
+        }
+      ]
+    },
+    {
+      "id": "p_spodoptera",
+      "cat": "insect",
+      "name": "دودة ورق القطن والديدان القارضة",
+      "sci": "Spodoptera littoralis / Agrotis ipsilon",
+      "crops": [
+        "sugarbeet",
+        "potato",
+        "tomato_pepper",
+        "legume",
+        "field",
+        "strawberry",
+        "medicinal"
+      ],
+      "cropNames": "بنجر السكر، البطاطس، الطماطم، الفاصوليا، البسلة، الذرة، القطن، البرسيم",
+      "symptoms": "قرض وتآكل الأوراق بشدة (أو قرض البادرات عند سطح التربة ليلاً في الدودة القارضة).",
+      "resistanceTip": "الرش عصراً/مساءً أفضل بكثير لنشاط اليرقات؛ ادمج مانع انسلاخ (IRAC-15) مع إيمامكتين أو كلورانترانيليبرول.",
+      "actives": [
+        {
+          "ar": "إيمامكتين بنزوات",
+          "en": "Emamectin benzoate",
+          "moa": "IRAC-6",
+          "role": "يرقات الأعمار الصغيرة والمتوسطة",
+          "rate": "30 جم/100ل",
+          "mixId": "i_emam"
+        },
+        {
+          "ar": "كلورانترانيليبرول",
+          "en": "Chlorantraniliprole",
+          "moa": "IRAC-28",
+          "role": "ممتد المفعول وآمن",
+          "rate": "25 سم³/100ل",
+          "mixId": "i_corag"
+        },
+        {
+          "ar": "إندوكساكارب",
+          "en": "Indoxacarb",
+          "moa": "IRAC-22A",
+          "role": "قوي للأعمار الكبيرة",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_indox"
+        },
+        {
+          "ar": "لوفينورون",
+          "en": "Lufenuron",
+          "moa": "IRAC-15",
+          "role": "مانع انسلاخ",
+          "rate": "80 سم³/100ل",
+          "mixId": "i_lufen"
+        },
+        {
+          "ar": "ميثوميل",
+          "en": "Methomyl",
+          "moa": "IRAC-1A",
+          "role": "صدمة سريعة (احذر فترة الأمان)",
+          "rate": "100 جم/100ل",
+          "mixId": "i_methom"
+        },
+        {
+          "ar": "لامبدا سيهالوثرين",
+          "en": "Lambda-cyhalothrin",
+          "moa": "IRAC-3A",
+          "role": "بالملامسة للقارضة",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_lambda"
+        }
+      ]
+    },
+    {
+      "id": "p_ptm",
+      "cat": "insect",
+      "name": "فراشة درنات البطاطس (سوسة البطاطس)",
+      "sci": "Phthorimaea operculella",
+      "crops": [
+        "potato"
+      ],
+      "cropNames": "البطاطس (العروش والدرنات والتقاوي)",
+      "symptoms": "أنفاق داخل الأوراق وداخل الدرنات المكشوفة مملوءة ببراز داكن تتبعها أعفان ثانوية بالتخزين.",
+      "resistanceTip": "ردّم الخطوط جيداً ومنع تشقق التربة الطينية بالري المنتظم، ورش العرش قبل التقليع بالتبادل بين IRAC-28 و IRAC-6 و IRAC-5.",
+      "actives": [
+        {
+          "ar": "كلورانترانيليبرول",
+          "en": "Chlorantraniliprole",
+          "moa": "IRAC-28",
+          "role": "وقائي وعلاجي ممتاز",
+          "rate": "25 سم³/100ل",
+          "mixId": "i_corag"
+        },
+        {
+          "ar": "إيمامكتين بنزوات",
+          "en": "Emamectin benzoate",
+          "moa": "IRAC-6",
+          "role": "عبر الورقة لليرقات",
+          "rate": "30 جم/100ل",
+          "mixId": "i_emam"
+        },
+        {
+          "ar": "سبينوساد",
+          "en": "Spinosad",
+          "moa": "IRAC-5",
+          "role": "ممتاز للعرش والتخزين الآمن",
+          "rate": "30 سم³/100ل",
+          "mixId": "i_spino"
+        },
+        {
+          "ar": "إندوكساكارب",
+          "en": "Indoxacarb",
+          "moa": "IRAC-22A",
+          "role": "يرقات الحقل",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_indox"
+        },
+        {
+          "ar": "لامبدا سيهالوثرين",
+          "en": "Lambda-cyhalothrin",
+          "moa": "IRAC-3A",
+          "role": "بالملامسة للفراشات",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_lambda"
+        }
+      ]
+    },
+    {
+      "id": "p_leafminer",
+      "cat": "insect",
+      "name": "صانعات الأنفاق (ذبابة الأنفاق)",
+      "sci": "Liriomyza trifolii / Liriomyza bryoniae",
+      "crops": [
+        "tomato_pepper",
+        "potato",
+        "legume",
+        "cucurbit",
+        "garlic_onion",
+        "sugarbeet"
+      ],
+      "cropNames": "الطماطم، البطاطس، البسلة، الفاصوليا، الخيار، البصل، بنجر السكر",
+      "symptoms": "أنفاق متعرجة بيضاء رفيعة داخل نصل الورقة تقلل البناء الضوئي وتجفف الأوراق.",
+      "resistanceTip": "أبامكتين وسيرومازين وسبينيتورام هي الأقوى لاختراق نسيج الورقة؛ تجنب الإفراط في البيرثرويدات لأنها تقتل طفيلاتها الطبيعية.",
+      "actives": [
+        {
+          "ar": "أبامكتين",
+          "en": "Abamectin",
+          "moa": "IRAC-6",
+          "role": "نافذ عبر الورقة لليرقات",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_abam"
+        },
+        {
+          "ar": "سيرومازين",
+          "en": "Cyromazine",
+          "moa": "IRAC-17",
+          "role": "منظم نمو متخصص للأنفاق",
+          "rate": "30 جم/100ل",
+          "mixId": ""
+        },
+        {
+          "ar": "سبينيتورام",
+          "en": "Spinetoram",
+          "moa": "IRAC-5",
+          "role": "قوي جداً لليرقات",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_spinet"
+        },
+        {
+          "ar": "كلورانترانيليبرول",
+          "en": "Chlorantraniliprole",
+          "moa": "IRAC-28",
+          "role": "نافذ وطويل الأثر",
+          "rate": "25 سم³/100ل",
+          "mixId": "i_corag"
+        }
+      ]
+    },
+    {
+      "id": "p_faw",
+      "cat": "insect",
+      "name": "دودة الحشد الخريفية",
+      "sci": "Spodoptera frugiperda",
+      "crops": [
+        "field",
+        "sugarbeet"
+      ],
+      "cropNames": "الذرة الشامية، الذرة الرفيعة، القمح، قصب السكر، بنجر السكر",
+      "symptoms": "ثقوب منتظمة في قلب (بلعوم) نبات الذرة مع وجود نشارة رطبة شبيهة بنشارة الخشب.",
+      "resistanceTip": "وجّه البشوري مباشرة داخل قلب النبات (البلعوم) عند الغروب ودوّر بين IRAC-6 و IRAC-28 و IRAC-5.",
+      "actives": [
+        {
+          "ar": "إيمامكتين بنزوات",
+          "en": "Emamectin benzoate",
+          "moa": "IRAC-6",
+          "role": "الأكثر كفاءة في البلعوم",
+          "rate": "30 جم/100ل",
+          "mixId": "i_emam"
+        },
+        {
+          "ar": "كلورانترانيليبرول",
+          "en": "Chlorantraniliprole",
+          "moa": "IRAC-28",
+          "role": "حماية ممتدة",
+          "rate": "25 سم³/100ل",
+          "mixId": "i_corag"
+        },
+        {
+          "ar": "سبينيتورام",
+          "en": "Spinetoram",
+          "moa": "IRAC-5",
+          "role": "سريع الفاعلية",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_spinet"
+        },
+        {
+          "ar": "لوفينورون",
+          "en": "Lufenuron",
+          "moa": "IRAC-15",
+          "role": "مانع انسلاخ للفقس الحديث",
+          "rate": "80 سم³/100ل",
+          "mixId": "i_lufen"
+        }
+      ]
+    },
+    {
+      "id": "p_podborer",
+      "cat": "insect",
+      "name": "ديدان القرون والثمار (دودة اللوز الأمريكية / ثاقبات القرون)",
+      "sci": "Helicoverpa armigera / Etiella zinckenella",
+      "crops": [
+        "legume",
+        "tomato_pepper",
+        "field"
+      ],
+      "cropNames": "البسلة، الفاصوليا، الفول، الطماطم، الفلفل، الذرة، القطن",
+      "symptoms": "ثقوب دائرية واضحة في القرون والثمار وتآكل البذور من الداخل مع تعفن الثمرة.",
+      "resistanceTip": "ابدأ الرش الوقائي فور بداية العقد وقبل دخول اليرقات داخل القرون.",
+      "actives": [
+        {
+          "ar": "كلورانترانيليبرول",
+          "en": "Chlorantraniliprole",
+          "moa": "IRAC-28",
+          "role": "وقائي ممتاز للقرون والثمار",
+          "rate": "25 سم³/100ل",
+          "mixId": "i_corag"
+        },
+        {
+          "ar": "إندوكساكارب",
+          "en": "Indoxacarb",
+          "moa": "IRAC-22A",
+          "role": "قوي لليرقات",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_indox"
+        },
+        {
+          "ar": "إيمامكتين بنزوات",
+          "en": "Emamectin benzoate",
+          "moa": "IRAC-6",
+          "role": "فعّال وسريع",
+          "rate": "30 جم/100ل",
+          "mixId": "i_emam"
+        },
+        {
+          "ar": "ألفا سايبرمثرين",
+          "en": "Alpha-cypermethrin",
+          "moa": "IRAC-3A",
+          "role": "بالملامسة",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_alpha"
+        }
+      ]
+    },
+    {
+      "id": "p_jassids",
+      "cat": "insect",
+      "name": "نطاطات الأوراق (الجاسيد)",
+      "sci": "Empoasca decipiens / Jacobiasca lybica",
+      "crops": [
+        "potato",
+        "legume",
+        "field",
+        "orchard",
+        "tomato_pepper"
+      ],
+      "cropNames": "البطاطس، الفاصوليا، القطن، الذرة، العنب، الفول السوداني",
+      "symptoms": "اصفرار واحتراق حواف الأوراق (Hopperburn) والتفافها للأعلى مع تقزم النبات.",
+      "resistanceTip": "دوّر بين النيونيكوتينويد (IRAC-4A) والبيرثرويدات (IRAC-3A) أو فلونيكاميد (IRAC-29).",
+      "actives": [
+        {
+          "ar": "إيميداكلوبريد",
+          "en": "Imidacloprid",
+          "moa": "IRAC-4A",
+          "role": "جهازي ممتاز",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_imida"
+        },
+        {
+          "ar": "ثياميثوكسام",
+          "en": "Thiamethoxam",
+          "moa": "IRAC-4A",
+          "role": "جهازي سريع",
+          "rate": "40 جم/100ل",
+          "mixId": "i_thiam"
+        },
+        {
+          "ar": "دينوتيفوران",
+          "en": "Dinotefuran",
+          "moa": "IRAC-4A",
+          "role": "سريع الصدمة",
+          "rate": "50 جم/100ل",
+          "mixId": "i_dinot"
+        },
+        {
+          "ar": "بيفنثرين",
+          "en": "Bifenthrin",
+          "moa": "IRAC-3A",
+          "role": "بالملامسة",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_bifen"
+        }
+      ]
+    },
+    {
+      "id": "p_fruitfly",
+      "cat": "insect",
+      "name": "ذبابة الفاكهة وذبابة الخوخ",
+      "sci": "Ceratitis capitata / Bactrocera zonata",
+      "crops": [
+        "orchard",
+        "tomato_pepper"
+      ],
+      "cropNames": "الموالح، المانجو، الخوخ، الجوافة، العنب، الفلفل",
+      "symptoms": "وخزات دقيقة على قشرة الثمرة تتحول لبقع طرية متعفنة مع يرقات بيضاء بالداخل وتساقط الثمار.",
+      "resistanceTip": "اعتمد على الرش الجزئي بالطعوم الجاذبة (بروتين هيدروليزات + سبينوساد أو مالاثيون) مع مصائد جاكسون.",
+      "actives": [
+        {
+          "ar": "سبينوساد",
+          "en": "Spinosad",
+          "moa": "IRAC-5",
+          "role": "طعم جاذب آمن للتصدير",
+          "rate": "حسب الطعم",
+          "mixId": "i_spino"
+        },
+        {
+          "ar": "مالاثيون",
+          "en": "Malathion",
+          "moa": "IRAC-1B",
+          "role": "رش جزئي مع جاذب",
+          "rate": "200 سم³/100ل",
+          "mixId": "i_mala"
+        },
+        {
+          "ar": "دلتامثرين",
+          "en": "Deltamethrin",
+          "moa": "IRAC-3A",
+          "role": "حماية سريعة قبل النضج",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_delta"
+        },
+        {
+          "ar": "لامبدا سيهالوثرين",
+          "en": "Lambda-cyhalothrin",
+          "moa": "IRAC-3A",
+          "role": "بالملامسة",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_lambda"
+        }
+      ]
+    },
+    {
+      "id": "p_scale_mealy",
+      "cat": "insect",
+      "name": "الحشرات القشرية والبق الدقيقي",
+      "sci": "Planococcus citri / Aonidiella aurantii",
+      "crops": [
+        "orchard",
+        "tomato_pepper",
+        "medicinal"
+      ],
+      "cropNames": "الموالح، العنب، المانجو، الزيتون، الرمان، الخضر",
+      "symptoms": "تجمعات قطنية بيضاء أو قشور صلبة على الأفرع والثمار مع ندوة عسلية وعفن هبابي وضعف الأشجار.",
+      "resistanceTip": "استخدم الزيت المعدني الصيفي (بشرط عدم خلطه بالكبريت!) مع سبيروتترامات أو بيريبروكسيفين عند خروج الحوريات الزاحفة.",
+      "actives": [
+        {
+          "ar": "سبيروتترامات",
+          "en": "Spirotetramat",
+          "moa": "IRAC-23",
+          "role": "جهازي ثنائي يخترق الشموع",
+          "rate": "75 سم³/100ل",
+          "mixId": "i_spirot"
+        },
+        {
+          "ar": "زيت معدني صيفي",
+          "en": "Mineral oil",
+          "moa": "UN-Physical",
+          "role": "خانق للحشرات والبيض",
+          "rate": "1-1.5 لتر/100ل",
+          "mixId": "a_oil"
+        },
+        {
+          "ar": "بيريبروكسيفين",
+          "en": "Pyriproxyfen",
+          "moa": "IRAC-7C",
+          "role": "منظم نمو للحوريات",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_pyrip"
+        },
+        {
+          "ar": "إيميداكلوبريد",
+          "en": "Imidacloprid",
+          "moa": "IRAC-4A",
+          "role": "جهازي (حقن أو رش)",
+          "rate": "60 سم³/100ل",
+          "mixId": "i_imida"
+        }
+      ]
+    },
+    {
+      "id": "p_beet_weevil",
+      "cat": "insect",
+      "name": "سوسة البنجر وخنفساء البراغيث وخنفساء السلحفاة",
+      "sci": "Lixus juncii / Cassida vittata / Phyllotreta",
+      "crops": [
+        "sugarbeet",
+        "potato",
+        "cucurbit"
+      ],
+      "cropNames": "بنجر السكر، البطاطس، القرعيات",
+      "symptoms": "ثقوب كثيفة تشبه طلقات الخرطوش على الأوراق (البراغيث) أو أنفاق في أعناق الأوراق والرأس (سوسة البنجر).",
+      "resistanceTip": "المكافحة المبكرة للخنافس قبل وضع البيض في أعناق الأوراق هي المفتاح؛ ضبط pH ماء الرش لـ 6.0 ضروري.",
+      "actives": [
+        {
+          "ar": "لامبدا سيهالوثرين",
+          "en": "Lambda-cyhalothrin",
+          "moa": "IRAC-3A",
+          "role": "صدمة سريعة للخنافس",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_lambda"
+        },
+        {
+          "ar": "ثياميثوكسام",
+          "en": "Thiamethoxam",
+          "moa": "IRAC-4A",
+          "role": "جهازي للأوراق والأعناق",
+          "rate": "40 جم/100ل",
+          "mixId": "i_thiam"
+        },
+        {
+          "ar": "ألفا سايبرمثرين",
+          "en": "Alpha-cypermethrin",
+          "moa": "IRAC-3A",
+          "role": "بالملامسة",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_alpha"
+        },
+        {
+          "ar": "كلوربيريفوس",
+          "en": "Chlorpyrifos",
+          "moa": "IRAC-1B",
+          "role": "للإصابات الشديدة المبكرة",
+          "rate": "250 سم³/100ل",
+          "mixId": "i_chlorp"
+        }
+      ]
+    },
+    {
+      "id": "p_cucurbit_beetle",
+      "cat": "insect",
+      "name": "خنفساء القثاء الحمراء والمنقطة",
+      "sci": "Aulacophora foveicollis / Epilachna",
+      "crops": [
+        "cucurbit",
+        "legume"
+      ],
+      "cropNames": "الخيار، الكوسة، البطيخ، الكنتالوب، الفاصوليا",
+      "symptoms": "تآكل شديد في الأوراق الفلقية والحقيقية للبادرات وقد تقرض اليرقات الجذور.",
+      "resistanceTip": "الرش في الصباح الباكر قبل طيران الخنافس ومعاملة الجذور بالمبيد الجهازي عند الشتل.",
+      "actives": [
+        {
+          "ar": "دلتامثرين",
+          "en": "Deltamethrin",
+          "moa": "IRAC-3A",
+          "role": "سريع على الخنافس",
+          "rate": "50 سم³/100ل",
+          "mixId": "i_delta"
+        },
+        {
+          "ar": "أسيتامبريد",
+          "en": "Acetamiprid",
+          "moa": "IRAC-4A",
+          "role": "جهازي آمن نسبياً على النحل",
+          "rate": "50 جم/100ل",
+          "mixId": "i_aceta"
+        },
+        {
+          "ar": "ثياميثوكسام",
+          "en": "Thiamethoxam",
+          "moa": "IRAC-4A",
+          "role": "جهازي للبادرات",
+          "rate": "40 جم/100ل",
+          "mixId": "i_thiam"
+        }
+      ]
+    },
+    {
+      "id": "p_onion_fly",
+      "cat": "insect",
+      "name": "ذبابة البصل والثوم (يرقات الأبصال)",
+      "sci": "Delia antiqua",
+      "crops": [
+        "garlic_onion"
+      ],
+      "cropNames": "الثوم، البصل",
+      "symptoms": "اصفرار وذبول الأوراق الوسطى وسهولة اقتلاع النبات مع وجود يرقات بيضاء صغيرة داخل الفصوص/الأبصال ورائحة تعفن.",
+      "resistanceTip": "تجنب التسميد بالسماد البلدي غير المتحلل لأنه يجذب الذبابة، واستخدم التسميد الكبريتي والمعاملة الأرضية المبكرة.",
+      "actives": [
+        {
+          "ar": "إيميداكلوبريد",
+          "en": "Imidacloprid",
+          "moa": "IRAC-4A",
+          "role": "حقن أرضي / معاملة تقاوي",
+          "rate": "250 سم³/فدان",
+          "mixId": "i_imida"
+        },
+        {
+          "ar": "سبينوساد",
+          "en": "Spinosad",
+          "moa": "IRAC-5",
+          "role": "معاملة تقاوي / رش",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_spino"
+        },
+        {
+          "ar": "كلوربيريفوس",
+          "en": "Chlorpyrifos",
+          "moa": "IRAC-1B",
+          "role": "حقن مع مياه الري (مبكراً)",
+          "rate": "1 لتر/فدان",
+          "mixId": "i_chlorp"
+        }
+      ]
+    },
+    {
+      "id": "p_molecricket",
+      "cat": "insect",
+      "name": "الحفار (كلب البحر)",
+      "sci": "Gryllotalpa gryllotalpa",
+      "crops": [
+        "potato",
+        "sugarbeet",
+        "tomato_pepper",
+        "cucurbit",
+        "field",
+        "garlic_onion"
+      ],
+      "cropNames": "البطاطس، بنجر السكر، الطماطم، الخيار، الذرة، الثوم",
+      "symptoms": "أنفاق سطحية متعرجة في التربة الرطبة وقرض جذور البادرات والدرنات وتجويفها.",
+      "resistanceTip": "أفضل مكافحة هي الطعم السام (جريش ذرة/ردة مبللة + مبيد) يُنثر عند الغروب عقب رية خفيفة.",
+      "actives": [
+        {
+          "ar": "كلوربيريفوس",
+          "en": "Chlorpyrifos",
+          "moa": "IRAC-1B",
+          "role": "طعم سام مساءً",
+          "rate": "1 لتر/فدان مع ردة",
+          "mixId": "i_chlorp"
+        },
+        {
+          "ar": "إيميداكلوبريد",
+          "en": "Imidacloprid",
+          "moa": "IRAC-4A",
+          "role": "حقن مع الري أو طعم",
+          "rate": "300 سم³/فدان",
+          "mixId": "i_imida"
+        },
+        {
+          "ar": "بيفنثرين",
+          "en": "Bifenthrin",
+          "moa": "IRAC-3A",
+          "role": "معاملة تربة",
+          "rate": "500 سم³/فدان",
+          "mixId": "i_bifen"
+        }
+      ]
+    },
+    {
+      "id": "p_wireworm",
+      "cat": "insect",
+      "name": "الدودة السلكية والجعل (يرقات التربة)",
+      "sci": "Agriotes spp. / Pentodon bispinosus",
+      "crops": [
+        "potato",
+        "sugarbeet",
+        "garlic_onion",
+        "field"
+      ],
+      "cropNames": "البطاطس، بنجر السكر، الثوم، الذرة",
+      "symptoms": "ثقوب ضيقة وعميقة داخل درنات البطاطس وجذور البنجر تشوّه المحصول وتقلل قيمته التسويقية.",
+      "resistanceTip": "المعاملة الوقائية عند الزراعة (أو الترديم الأول) هي الأنجح لأن اليرقات تعيش تحت سطح التربة.",
+      "actives": [
+        {
+          "ar": "بيفنثرين",
+          "en": "Bifenthrin",
+          "moa": "IRAC-3A",
+          "role": "حاجز تربة عند الزراعة",
+          "rate": "500 سم³/فدان",
+          "mixId": "i_bifen"
+        },
+        {
+          "ar": "ثياميثوكسام",
+          "en": "Thiamethoxam",
+          "moa": "IRAC-4A",
+          "role": "معاملة تقاوي / حقن",
+          "rate": "200 جم/فدان",
+          "mixId": "i_thiam"
+        },
+        {
+          "ar": "كلورانترانيليبرول",
+          "en": "Chlorantraniliprole",
+          "moa": "IRAC-28",
+          "role": "فعّال جداً للجعل",
+          "rate": "150 سم³/فدان",
+          "mixId": "i_corag"
+        }
+      ]
+    },
+    {
+      "id": "p_lateblight",
+      "cat": "fungus",
+      "name": "الندوة المتأخرة",
+      "sci": "Phytophthora infestans",
+      "crops": [
+        "potato",
+        "tomato_pepper"
+      ],
+      "cropNames": "البطاطس، الطماطم",
+      "symptoms": "بقع مائية داكنة على حواف الأوراق يتكون أسفلها زغب أبيض في الصباح الباكر مع تدهور سريع للعرش وتعفن الدرنات.",
+      "resistanceTip": "مرض طارئ في الشبورة والندى؛ دوّر بين FRAC-40 (مانديبروباميد/دايمثومورف) و FRAC-27 (سيموكسانيل) و FRAC-4 (ميتالاكسيل) مع وقائي M03/M05.",
+      "actives": [
+        {
+          "ar": "مانديبروباميد",
+          "en": "Mandipropamid",
+          "moa": "FRAC-40",
+          "role": "وقائي وعلاجي فائق للأوراق",
+          "rate": "60 سم³/100ل",
+          "mixId": "f_mandi"
+        },
+        {
+          "ar": "دايمثومورف",
+          "en": "Dimethomorph",
+          "moa": "FRAC-40",
+          "role": "جهازي موضعي ومضاد للتجرثم",
+          "rate": "100 جم/100ل",
+          "mixId": "f_dimetho"
+        },
+        {
+          "ar": "سيموكسانيل",
+          "en": "Cymoxanil",
+          "moa": "FRAC-27",
+          "role": "علاجي سريع الاختراق",
+          "rate": "150 جم/100ل",
+          "mixId": "f_cymox"
+        },
+        {
+          "ar": "ميتالاكسيل-M (ميفينوكسام)",
+          "en": "Metalaxyl-M",
+          "moa": "FRAC-4",
+          "role": "جهازي (يُخلط بوقائي دائماً)",
+          "rate": "200 جم/100ل",
+          "mixId": "f_meta"
+        },
+        {
+          "ar": "مانكوزيب",
+          "en": "Mancozeb",
+          "moa": "FRAC-M03",
+          "role": "وقائي متعدد المواقع",
+          "rate": "250 جم/100ل",
+          "mixId": "f_manco"
+        },
+        {
+          "ar": "كلوروثالونيل",
+          "en": "Chlorothalonil",
+          "moa": "FRAC-M05",
+          "role": "وقائي قوي (ممنوع مع الزيوت)",
+          "rate": "200 سم³/100ل",
+          "mixId": "f_chloro"
+        }
+      ]
+    },
+    {
+      "id": "p_earlyblight",
+      "cat": "fungus",
+      "name": "الندوة المبكرة والتبقع الألترناري",
+      "sci": "Alternaria solani",
+      "crops": [
+        "potato",
+        "tomato_pepper",
+        "sugarbeet"
+      ],
+      "cropNames": "البطاطس، الطماطم، الباذنجان، بنجر السكر",
+      "symptoms": "بقع بنية داكنة على الأوراق السفلية تتميز بحلقات متداخلة (شكل لوحة التصويب) تحيط بها هالة صفراء.",
+      "resistanceTip": "دوّر بين الستروبيلورين (FRAC-11) والتريازولات (FRAC-3) و SDHI (FRAC-7) لتجنب مقاومة الألترناريا.",
+      "actives": [
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي وعلاجي واسع",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "تريازول متخصص للندوة المبكرة",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "بوسكاليد",
+          "en": "Boscalid",
+          "moa": "FRAC-7",
+          "role": "ممتاز ضد السلالات المقاومة",
+          "rate": "50 جم/100ل",
+          "mixId": "f_bosca"
+        },
+        {
+          "ar": "إيبروديون",
+          "en": "Iprodione",
+          "moa": "FRAC-2",
+          "role": "ملامسة وعلاجي",
+          "rate": "150 سم³/100ل",
+          "mixId": "f_iprod"
+        },
+        {
+          "ar": "مانكوزيب",
+          "en": "Mancozeb",
+          "moa": "FRAC-M03",
+          "role": "وقائي أساسي",
+          "rate": "250 جم/100ل",
+          "mixId": "f_manco"
+        }
+      ]
+    },
+    {
+      "id": "p_powdery",
+      "cat": "fungus",
+      "name": "البياض الدقيقي",
+      "sci": "Erysiphe pisi / Podosphaera xanthii / Leveillula taurica",
+      "crops": [
+        "legume",
+        "cucurbit",
+        "tomato_pepper",
+        "orchard",
+        "sugarbeet",
+        "field",
+        "strawberry"
+      ],
+      "cropNames": "البسلة، الخيار، الكوسة، الطماطم، الفلفل، العنب، المانجو، بنجر السكر، القمح، الفراولة",
+      "symptoms": "بقع بيضاء دقيقة تشبه البودرة على سطح الأوراق والقرون والسيقان تؤدي لاصفرارها وجفافها.",
+      "resistanceTip": "لا تستخدم الكبريت فوق 32°م أو مع الزيوت؛ دوّر بين FRAC-M02 و FRAC-3 و FRAC-11 و FRAC-7.",
+      "actives": [
+        {
+          "ar": "كبريت ميكروني 80%",
+          "en": "Sulfur",
+          "moa": "FRAC-M02",
+          "role": "وقائي أساسي واقتصادي",
+          "rate": "250 جم/100ل",
+          "mixId": "f_sulfur"
+        },
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "جهازي علاجي ممتاز",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "تيبوكونازول",
+          "en": "Tebuconazole",
+          "moa": "FRAC-3",
+          "role": "جهازي للبياض والصدأ",
+          "rate": "75 سم³/100ل",
+          "mixId": "f_tebu"
+        },
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي واسع",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "فلوبيرام",
+          "en": "Fluopyram",
+          "moa": "FRAC-7",
+          "role": "جهازي حديث شديد الفاعلية",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_fluop"
+        },
+        {
+          "ar": "بنكونازول",
+          "en": "Penconazole",
+          "moa": "FRAC-3",
+          "role": "تريازول متخصص للبياض",
+          "rate": "25 سم³/100ل",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_downy",
+      "cat": "fungus",
+      "name": "البياض الزغبي",
+      "sci": "Peronospora destructor / Pseudoperonospora cubensis / Plasmopara viticola",
+      "crops": [
+        "garlic_onion",
+        "cucurbit",
+        "orchard",
+        "legume"
+      ],
+      "cropNames": "البصل، الثوم، الخيار، القرعيات، العنب، البسلة",
+      "symptoms": "بقع صفراء شاحبة على السطح العلوي يقابلها نمو زغبي رمادي أو بنفسجي أسفل الورقة في الأجواء الرطبة.",
+      "resistanceTip": "دوّر بين فوستيل الألومنيوم (ممنوع مع النحاس!) ودايمثومورف ومانديبروباميد وميتالاكسيل مع مانكوزيب.",
+      "actives": [
+        {
+          "ar": "دايمثومورف",
+          "en": "Dimethomorph",
+          "moa": "FRAC-40",
+          "role": "ممتاز للزغبي في البصل والخيار",
+          "rate": "100 جم/100ل",
+          "mixId": "f_dimetho"
+        },
+        {
+          "ar": "مانديبروباميد",
+          "en": "Mandipropamid",
+          "moa": "FRAC-40",
+          "role": "وقائي وعلاجي قوي",
+          "rate": "60 سم³/100ل",
+          "mixId": "f_mandi"
+        },
+        {
+          "ar": "فوستيل ألومنيوم",
+          "en": "Fosetyl-aluminium",
+          "moa": "FRAC-P07",
+          "role": "جهازي صاعد وهابط (لا يخلط بالنحاس)",
+          "rate": "250 جم/100ل",
+          "mixId": "f_fosetyl"
+        },
+        {
+          "ar": "ميتالاكسيل-M",
+          "en": "Metalaxyl-M",
+          "moa": "FRAC-4",
+          "role": "جهازي علاجي",
+          "rate": "200 جم/100ل",
+          "mixId": "f_meta"
+        },
+        {
+          "ar": "سيموكسانيل",
+          "en": "Cymoxanil",
+          "moa": "FRAC-27",
+          "role": "علاجي سريع",
+          "rate": "150 جم/100ل",
+          "mixId": "f_cymox"
+        },
+        {
+          "ar": "بروباموكارب",
+          "en": "Propamocarb",
+          "moa": "FRAC-28",
+          "role": "جهازي آمن للخضر",
+          "rate": "250 سم³/100ل",
+          "mixId": "f_propam"
+        }
+      ]
+    },
+    {
+      "id": "p_botrytis",
+      "cat": "fungus",
+      "name": "العفن الرمادي (البوترايتس)",
+      "sci": "Botrytis cinerea",
+      "crops": [
+        "strawberry",
+        "tomato_pepper",
+        "orchard",
+        "legume",
+        "garlic_onion"
+      ],
+      "cropNames": "الفراولة، الطماطم، العنب، الفاصوليا، البسلة، البصل",
+      "symptoms": "بقع طرية مائية على الأزهار والثمار والأوراق يكسوها عفن زغبي رمادي كثيف في الرطوبة العالية.",
+      "resistanceTip": "قلّل الرطوبة والنيتروجين الزائد ودوّر بين FRAC-9+12 (سويتش) و FRAC-7 (بوسكاليد) و FRAC-2 (إيبروديون).",
+      "actives": [
+        {
+          "ar": "سيبردينيل + فلوديوكسونيل",
+          "en": "Cyprodinil",
+          "moa": "FRAC-9+12",
+          "role": "أقوى توليفة للعفن الرمادي",
+          "rate": "75 جم/100ل",
+          "mixId": "f_switch"
+        },
+        {
+          "ar": "بوسكاليد",
+          "en": "Boscalid",
+          "moa": "FRAC-7",
+          "role": "وقائي وعلاجي ممتاز",
+          "rate": "50 جم/100ل",
+          "mixId": "f_bosca"
+        },
+        {
+          "ar": "إيبروديون",
+          "en": "Iprodione",
+          "moa": "FRAC-2",
+          "role": "ملامسة وعلاجي",
+          "rate": "150 سم³/100ل",
+          "mixId": "f_iprod"
+        },
+        {
+          "ar": "فلوبيرام",
+          "en": "Fluopyram",
+          "moa": "FRAC-7",
+          "role": "حماية ممتدة للثمار",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_fluop"
+        },
+        {
+          "ar": "كابتان",
+          "en": "Captan",
+          "moa": "FRAC-M04",
+          "role": "وقائي (حساس جداً لقلوية الماء)",
+          "rate": "250 جم/100ل",
+          "mixId": "f_captan"
+        }
+      ]
+    },
+    {
+      "id": "p_whiterot",
+      "cat": "fungus",
+      "name": "العفن الأبيض في الثوم والبصل",
+      "sci": "Sclerotium cepivorum",
+      "crops": [
+        "garlic_onion"
+      ],
+      "cropNames": "الثوم، البصل",
+      "symptoms": "اصفرار وموت الأوراق من القمة للقاعدة مع نمو فطري أبيض قطني حول البصلة مليء بأجسام حجرية سوداء دقيقة.",
+      "resistanceTip": "المعاملة الوقائية بنقع الفصوص قبل الزراعة ثم حقن/رش قاعدة النباتات عند عمر 45 و 75 يوماً ضرورية جداً.",
+      "actives": [
+        {
+          "ar": "تيبوكونازول",
+          "en": "Tebuconazole",
+          "moa": "FRAC-3",
+          "role": "معاملة تقاوي وحقن تربة أساسي",
+          "rate": "250 سم³/فدان",
+          "mixId": "f_tebu"
+        },
+        {
+          "ar": "بوسكاليد",
+          "en": "Boscalid",
+          "moa": "FRAC-7",
+          "role": "وقائي عالي الكفاءة للأجسام الحجرية",
+          "rate": "200 جم/فدان",
+          "mixId": "f_bosca"
+        },
+        {
+          "ar": "فلوبيرام",
+          "en": "Fluopyram",
+          "moa": "FRAC-7",
+          "role": "حقن تربة ممتاز",
+          "rate": "200 سم³/فدان",
+          "mixId": "f_fluop"
+        },
+        {
+          "ar": "إيبروديون",
+          "en": "Iprodione",
+          "moa": "FRAC-2",
+          "role": "وقائي حول قاعدة النبات",
+          "rate": "500 سم³/فدان",
+          "mixId": "f_iprod"
+        }
+      ]
+    },
+    {
+      "id": "p_rootrot",
+      "cat": "fungus",
+      "name": "أعفان الجذور وموت البادرات (فيوزاريوم / ريزوكتونيا / بيثيوم)",
+      "sci": "Fusarium / Rhizoctonia / Pythium / Phytophthora",
+      "crops": [
+        "potato",
+        "legume",
+        "tomato_pepper",
+        "cucurbit",
+        "sugarbeet",
+        "garlic_onion",
+        "strawberry",
+        "medicinal"
+      ],
+      "cropNames": "البطاطس، البسلة، الفاصوليا، الطماطم، الخيار، بنجر السكر، الثوم، الفراولة، العتر",
+      "symptoms": "اختناق وتلون الساق أسفل سطح التربة باللون البني، تعفن الشعيرات الجذرية، ذبول وموت البادرات خاصة في التربة الطينية الثقيلة.",
+      "resistanceTip": "تجنب التغريق في الأراضي الطينية، واخلط مبيد للبيثيوم (بروباموكارب/ميتالاكسيل/فوستيل) مع مبيد للريزوكتونيا والفيوزاريوم (ثيوفانات/أزوكسي/فلوتولانيل).",
+      "actives": [
+        {
+          "ar": "بروباموكارب",
+          "en": "Propamocarb",
+          "moa": "FRAC-28",
+          "role": "متخصص للبيثيوم والفيتوفثورا",
+          "rate": "1 لتر/فدان",
+          "mixId": "f_propam"
+        },
+        {
+          "ar": "ثيوفانات ميثيل",
+          "en": "Thiophanate-methyl",
+          "moa": "FRAC-1",
+          "role": "فيوزاريوم وريزوكتونيا",
+          "rate": "500 جم/فدان",
+          "mixId": "f_thioph"
+        },
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "واسع للريزوكتونيا والبيثيوم",
+          "rate": "400 سم³/فدان",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "فوستيل ألومنيوم",
+          "en": "Fosetyl-aluminium",
+          "moa": "FRAC-P07",
+          "role": "أعفان جذور فطريات بيضية",
+          "rate": "1 كجم/فدان",
+          "mixId": "f_fosetyl"
+        },
+        {
+          "ar": "هيمكسازول",
+          "en": "Hymexazol",
+          "moa": "FRAC-32",
+          "role": "ممتاز للفيوزاريوم والبيثيوم وتنشيط الجذر",
+          "rate": "500 سم³/فدان",
+          "mixId": ""
+        },
+        {
+          "ar": "ميتالاكسيل-M",
+          "en": "Metalaxyl-M",
+          "moa": "FRAC-4",
+          "role": "للبيثيوم والفيتوفثورا",
+          "rate": "500 جم/فدان",
+          "mixId": "f_meta"
+        }
+      ]
+    },
+    {
+      "id": "p_blackscurf",
+      "cat": "fungus",
+      "name": "القشرة السوداء وتقرح الساق (الريزوكتونيا)",
+      "sci": "Rhizoctonia solani",
+      "crops": [
+        "potato",
+        "legume",
+        "sugarbeet",
+        "field"
+      ],
+      "cropNames": "البطاطس، الفاصوليا، بنجر السكر، القطن",
+      "symptoms": "تقرحات بنية غائرة على السوق الأرضية للبطاطس وقشور سوداء صلبة على الدرنات تشبه الطين الجاف لا تزول بالغسيل.",
+      "resistanceTip": "معاملة الدرنات (التقاوي) أو الرش في بطن الخط عند الزراعة بفلوتولانيل أو أزوكسي ستروبين يحمي المحصول طوال الموسم.",
+      "actives": [
+        {
+          "ar": "فلوتولانيل",
+          "en": "Flutolanil",
+          "moa": "FRAC-7",
+          "role": "الأقوى والأكثر تخصصاً للريزوكتونيا",
+          "rate": "500 جم/طن تقاوي",
+          "mixId": "f_fluto"
+        },
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "رش في الخط عند الزراعة",
+          "rate": "500 سم³/فدان",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "بنسيكورون",
+          "en": "Pencycuron",
+          "moa": "FRAC-20",
+          "role": "متخصص لمعاملة تقاوي البطاطس",
+          "rate": "حسب التركيز",
+          "mixId": ""
+        },
+        {
+          "ar": "ثيوفانات ميثيل",
+          "en": "Thiophanate-methyl",
+          "moa": "FRAC-1",
+          "role": "معاملة بذور وتقاوي",
+          "rate": "2 جم/كجم بذور",
+          "mixId": "f_thioph"
+        }
+      ]
+    },
+    {
+      "id": "p_rust",
+      "cat": "fungus",
+      "name": "الأصداء (الصدأ الأصفر والبرتقالي والبني)",
+      "sci": "Puccinia striiformis / Puccinia allii / Uromyces",
+      "crops": [
+        "field",
+        "garlic_onion",
+        "legume"
+      ],
+      "cropNames": "القمح، الثوم، البصل، الفول البلدي، الفاصوليا، البسلة",
+      "symptoms": "بثرات مسحوقية صفراء أو برتقالية أو بنية محمرة على الأوراق والسيقان تترك لون الصدأ عند لمسها بالأصبع.",
+      "resistanceTip": "التريازولات مع الستروبيلورين تحقق أعلى وقاية وعلاج؛ لا تنتظر انتشار البثرات في القمح والثوم.",
+      "actives": [
+        {
+          "ar": "تيبوكونازول",
+          "en": "Tebuconazole",
+          "moa": "FRAC-3",
+          "role": "جهازي سريع للأصداء",
+          "rate": "75 سم³/100ل",
+          "mixId": "f_tebu"
+        },
+        {
+          "ar": "بروبيكونازول",
+          "en": "Propiconazole",
+          "moa": "FRAC-3",
+          "role": "متخصص لأصداء القمح والثوم",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_propi"
+        },
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي يطيل عمر الورقة الخضراء",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "ممتاز للثوم والبقوليات",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "بيراكلوستروبين",
+          "en": "Pyraclostrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي ومنشط فسيولوجي",
+          "rate": "50 جم/100ل",
+          "mixId": "f_pyrac"
+        }
+      ]
+    },
+    {
+      "id": "p_cercospora",
+      "cat": "fungus",
+      "name": "التبقع السركسبوري (تبقع أوراق بنجر السكر)",
+      "sci": "Cercospora beticola",
+      "crops": [
+        "sugarbeet",
+        "tomato_pepper",
+        "legume"
+      ],
+      "cropNames": "بنجر السكر، الفلفل، الفول السوداني",
+      "symptoms": "بقع دائرية صغيرة رمادية المركز محاطة بحافة بنية محمرة/أرجوانية تتسع وتسبب جفاف الأوراق وانخفاض نسبة السكر.",
+      "resistanceTip": "سركسبورا البنجر سريعة تكوين المقاومة للستروبيلورين؛ اخلط أو دوّر التريازولات (FRAC-3) مع وقائي (مانكوزيب/نحاس) ولا تكرر FRAC-11.",
+      "actives": [
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "عمود فقري لمكافحة سركسبورا البنجر",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "بروبيكونازول",
+          "en": "Propiconazole",
+          "moa": "FRAC-3",
+          "role": "جهازي علاجي ممتاز",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_propi"
+        },
+        {
+          "ar": "تيبوكونازول",
+          "en": "Tebuconazole",
+          "moa": "FRAC-3",
+          "role": "جهازي قوي",
+          "rate": "75 سم³/100ل",
+          "mixId": "f_tebu"
+        },
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي (مرة أو مرتين فقط بالموسم)",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "أوكسي كلوريد النحاس",
+          "en": "Copper oxychloride",
+          "moa": "FRAC-M01",
+          "role": "وقائي لكسر المقاومة",
+          "rate": "250 جم/100ل",
+          "mixId": "f_cuox"
+        }
+      ]
+    },
+    {
+      "id": "p_purpleblotch",
+      "cat": "fungus",
+      "name": "اللطعة الأرجوانية وتبقع ستمفيليوم",
+      "sci": "Alternaria porri / Stemphylium vesicarium",
+      "crops": [
+        "garlic_onion"
+      ],
+      "cropNames": "البصل، الثوم",
+      "symptoms": "بقع غائرة مستطيلة لونها بنفسجي/أرجواني محاطة بهالة صفراء تؤدي لانكسار وجفاف أوراق الثوم والبصل.",
+      "resistanceTip": "استخدم مادة ناشرة طبيعية أو سيليكونية لالتصاق المبيد بأوراق الثوم والبصل الشمعية ودوّر بين FRAC-3 و FRAC-11 و FRAC-7.",
+      "actives": [
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "علاجي قوي جداً",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي وممتاز للستمفيليوم",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "بوسكاليد",
+          "en": "Boscalid",
+          "moa": "FRAC-7",
+          "role": "عالي الكفاءة للستمفيليوم",
+          "rate": "50 جم/100ل",
+          "mixId": "f_bosca"
+        },
+        {
+          "ar": "إيبروديون",
+          "en": "Iprodione",
+          "moa": "FRAC-2",
+          "role": "ملامسة وعلاجي",
+          "rate": "150 سم³/100ل",
+          "mixId": "f_iprod"
+        },
+        {
+          "ar": "مانكوزيب",
+          "en": "Mancozeb",
+          "moa": "FRAC-M03",
+          "role": "وقائي أساسي",
+          "rate": "250 جم/100ل",
+          "mixId": "f_manco"
+        }
+      ]
+    },
+    {
+      "id": "p_anthracnose",
+      "cat": "fungus",
+      "name": "الأنثراكنوز (تبقع وعفن الثمار الغائر)",
+      "sci": "Colletotrichum gloeosporioides / Colletotrichum acutatum",
+      "crops": [
+        "strawberry",
+        "orchard",
+        "tomato_pepper",
+        "legume",
+        "cucurbit"
+      ],
+      "cropNames": "الفراولة، المانجو، الطماطم، الفلفل، الفاصوليا، الخيار",
+      "symptoms": "بقع دائرية غائرة داكنة على الثمار والقرون والأوراق تظهر بها كتل جراثيم وردية/برتقالية في الرطوبة.",
+      "resistanceTip": "دوّر بين الستروبيلورين (FRAC-11) والتريازولات (FRAC-3) والمبيدات الوقائية متعددة المواقع (FRAC-M04/M05).",
+      "actives": [
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "الأكثر فاعلية وقائياً",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "بيراكلوستروبين",
+          "en": "Pyraclostrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي وعلاجي",
+          "rate": "50 جم/100ل",
+          "mixId": "f_pyrac"
+        },
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "جهازي علاجي",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "كلوروثالونيل",
+          "en": "Chlorothalonil",
+          "moa": "FRAC-M05",
+          "role": "وقائي قوي",
+          "rate": "200 سم³/100ل",
+          "mixId": "f_chloro"
+        },
+        {
+          "ar": "كابتان",
+          "en": "Captan",
+          "moa": "FRAC-M04",
+          "role": "وقائي آمن للثمار",
+          "rate": "250 جم/100ل",
+          "mixId": "f_captan"
+        }
+      ]
+    },
+    {
+      "id": "p_vascular_wilt",
+      "cat": "fungus",
+      "name": "الذبول الوعائي (فيوزاريوم وفيرتيسيليوم)",
+      "sci": "Fusarium oxysporum / Verticillium dahliae",
+      "crops": [
+        "tomato_pepper",
+        "potato",
+        "cucurbit",
+        "legume",
+        "strawberry"
+      ],
+      "cropNames": "الطماطم، البطاطس، البطيخ، الخيار، الفلفل، الفاصوليا، الفراولة",
+      "symptoms": "ذبول تدريجي في جانب واحد من النبات مع تلون الأوعية الخشبية داخل الساق باللون البني عند شقها طولياً.",
+      "resistanceTip": "العلاج بعد التقدم صعب؛ التركيز على الوقاية المبكرة بالحقن الأرضي والتسميد المتوازن بالبوتاسيوم والكالسيوم والحيويات (ترايكوديرما).",
+      "actives": [
+        {
+          "ar": "ثيوفانات ميثيل",
+          "en": "Thiophanate-methyl",
+          "moa": "FRAC-1",
+          "role": "حقن تربة للأوعية",
+          "rate": "500 جم/فدان",
+          "mixId": "f_thioph"
+        },
+        {
+          "ar": "كاربندازيم",
+          "en": "Carbendazim",
+          "moa": "FRAC-1",
+          "role": "حقن جذور وقائي",
+          "rate": "500 سم³/فدان",
+          "mixId": "f_carben"
+        },
+        {
+          "ar": "هيمكسازول",
+          "en": "Hymexazol",
+          "moa": "FRAC-32",
+          "role": "معاملة جذور مبكرة",
+          "rate": "500 سم³/فدان",
+          "mixId": ""
+        },
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي للتربة",
+          "rate": "400 سم³/فدان",
+          "mixId": "f_azoxy"
+        }
+      ]
+    },
+    {
+      "id": "p_gummystem",
+      "cat": "fungus",
+      "name": "لفحة الساق الصمغية (الديديميلا)",
+      "sci": "Stagonosporopsis cucurbitacearum (Didymella bryoniae)",
+      "crops": [
+        "cucurbit"
+      ],
+      "cropNames": "الخيار، البطيخ، الكنتالوب، الكوسة",
+      "symptoms": "تقرحات على الساق قرب سطح التربة تفرز إفرازات صمغية كهرمانية/حمراء وبقع مثلثة بنية على حواف الأوراق.",
+      "resistanceTip": "امنع تلامس ماء الري للساق ودوّر بين دايفينوكونازول وبوسكاليد وكلوروثالونيل.",
+      "actives": [
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "علاجي ممتاز",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "بوسكاليد",
+          "en": "Boscalid",
+          "moa": "FRAC-7",
+          "role": "قوي جداً ضد السلالات المقاومة",
+          "rate": "50 جم/100ل",
+          "mixId": "f_bosca"
+        },
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي فعال",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "كلوروثالونيل",
+          "en": "Chlorothalonil",
+          "moa": "FRAC-M05",
+          "role": "وقائي بالملامسة",
+          "rate": "200 سم³/100ل",
+          "mixId": "f_chloro"
+        }
+      ]
+    },
+    {
+      "id": "p_septoria",
+      "cat": "fungus",
+      "name": "تبقع الأوراق السبتوري",
+      "sci": "Septoria lycopersici / Zymoseptoria tritici",
+      "crops": [
+        "tomato_pepper",
+        "field"
+      ],
+      "cropNames": "الطماطم، القمح، الشعير",
+      "symptoms": "بقع دائرية صغيرة رمادية ذات نقاط سوداء دقيقة (بكنيدات) بالمركز على الأوراق السفلية تتسبب في تساقطها.",
+      "resistanceTip": "دوّر بين FRAC-3 و FRAC-11 مع وقائي مانكوزيب أو كلوروثالونيل.",
+      "actives": [
+        {
+          "ar": "أزوكسي ستروبين",
+          "en": "Azoxystrobin",
+          "moa": "FRAC-11",
+          "role": "وقائي ممتاز",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_azoxy"
+        },
+        {
+          "ar": "بروبيكونازول",
+          "en": "Propiconazole",
+          "moa": "FRAC-3",
+          "role": "علاجي للقمح",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_propi"
+        },
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "علاجي للطماطم",
+          "rate": "50 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "مانكوزيب",
+          "en": "Mancozeb",
+          "moa": "FRAC-M03",
+          "role": "وقائي",
+          "rate": "250 جم/100ل",
+          "mixId": "f_manco"
+        }
+      ]
+    },
+    {
+      "id": "p_sootymold",
+      "cat": "fungus",
+      "name": "العفن الهبابي",
+      "sci": "Capnodium spp. / Cladosporium",
+      "crops": [
+        "orchard",
+        "tomato_pepper",
+        "cucurbit"
+      ],
+      "cropNames": "الموالح، المانجو، العنب، الزيتون، الخضر",
+      "symptoms": "طبقة سوداء شبيهة بالسخام تغطي الأوراق والثمار وتحجب الضوء؛ تنمو على الندوة العسلية للمن والذبابة والبق الدقيقي.",
+      "resistanceTip": "الحل الجذري هو مكافحة الحشرة الثاقبة الماصة أولاً، ثم غسيل الأشجار بزيت معدني صيفي أو نحاس (بدون خلطهما مع الكبريت!).",
+      "actives": [
+        {
+          "ar": "زيت معدني صيفي",
+          "en": "Mineral oil",
+          "moa": "UN-Physical",
+          "role": "تفكيك وغسيل الطبقة السوداء",
+          "rate": "1 لتر/100ل",
+          "mixId": "a_oil"
+        },
+        {
+          "ar": "أوكسي كلوريد النحاس",
+          "en": "Copper oxychloride",
+          "moa": "FRAC-M01",
+          "role": "تطهير فطري سطحي",
+          "rate": "250 جم/100ل",
+          "mixId": "f_cuox"
+        },
+        {
+          "ar": "جلوكونات النحاس",
+          "en": "Copper gluconate",
+          "moa": "FRAC-M01",
+          "role": "نحاس عضوي لطيف",
+          "rate": "150 سم³/100ل",
+          "mixId": "f_cugluc"
+        }
+      ]
+    },
+    {
+      "id": "p_scab_curl",
+      "cat": "fungus",
+      "name": "جرب التفاح والكمثرى وتجعد أوراق الخوخ",
+      "sci": "Venturia inaequalis / Taphrina deformans",
+      "crops": [
+        "orchard"
+      ],
+      "cropNames": "التفاح، الكمثرى، الخوخ، المشمش",
+      "symptoms": "بقع زيتونية متفلنة على الثمار والأوراق (الجرب)، أو تضخم وتجعد واحمرار الأوراق الحديثة في الربيع (تجعد الخوخ).",
+      "resistanceTip": "الرش الشتوي الوقائي بالنحاس قبل تفتح البراعم أساسي، ثم التدوير بين دودين وكابتان ودايفينوكونازول.",
+      "actives": [
+        {
+          "ar": "هيدروكسيد النحاس",
+          "en": "Copper hydroxide",
+          "moa": "FRAC-M01",
+          "role": "رش شتوي قبل تفتح البراعم",
+          "rate": "200 جم/100ل",
+          "mixId": "f_cuhyd"
+        },
+        {
+          "ar": "دايفينوكونازول",
+          "en": "Difenoconazole",
+          "moa": "FRAC-3",
+          "role": "علاجي ممتاز للجرب",
+          "rate": "30 سم³/100ل",
+          "mixId": "f_difeno"
+        },
+        {
+          "ar": "كابتان",
+          "en": "Captan",
+          "moa": "FRAC-M04",
+          "role": "وقائي للثمار",
+          "rate": "250 جم/100ل",
+          "mixId": "f_captan"
+        },
+        {
+          "ar": "دودين",
+          "en": "Dodine",
+          "moa": "FRAC-U12",
+          "role": "وقائي وعلاجي مبكر للجرب",
+          "rate": "100 سم³/100ل",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_brownrot",
+      "cat": "bacteria",
+      "name": "العفن البني (الذبول البكتيري)",
+      "sci": "Ralstonia solanacearum",
+      "crops": [
+        "potato",
+        "tomato_pepper"
+      ],
+      "cropNames": "البطاطس، الطماطم، الباذنجان",
+      "symptoms": "ذبول مفاجئ للأوراق مع بقائها خضراء، وتلون الحلقة الوعائية للدرنة بالبني مع خروج إفرازات بكتيرية كريمية (اختبار الكوب الزجاجي).",
+      "resistanceTip": "مرض حجري لا يوجد له مبيد علاجي شافٍ داخل الأنسجة؛ الوقاية بالتقاوي المعتمدة الخالية من المرض، تطهير آلات التقطيع، والوقاية بالنحاس والحيويات (باسيلس).",
+      "actives": [
+        {
+          "ar": "هيدروكسيد النحاس",
+          "en": "Copper hydroxide",
+          "moa": "FRAC-M01",
+          "role": "وقائي للحد من الانتشار السطحي",
+          "rate": "200 جم/100ل",
+          "mixId": "f_cuhyd"
+        },
+        {
+          "ar": "أوكسي كلوريد النحاس",
+          "en": "Copper oxychloride",
+          "moa": "FRAC-M01",
+          "role": "وقائي (لا يخلط بالأحماض)",
+          "rate": "250 جم/100ل",
+          "mixId": "f_cuox"
+        },
+        {
+          "ar": "جلوكونات النحاس",
+          "en": "Copper gluconate",
+          "moa": "FRAC-M01",
+          "role": "نحاس عضوي محفز للمقاومة",
+          "rate": "150 سم³/100ل",
+          "mixId": "f_cugluc"
+        },
+        {
+          "ar": "باسيلس أميلوليكويفاسينس (حيوي)",
+          "en": "Bacillus amyloliquefaciens",
+          "moa": "FRAC-BM02",
+          "role": "مقاومة حيوية في منطقة الجذور",
+          "rate": "حسب المنتج",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_softrot",
+      "cat": "bacteria",
+      "name": "العفن الطري والساق السوداء البكتيري",
+      "sci": "Pectobacterium carotovorum / Dickeya spp.",
+      "crops": [
+        "potato",
+        "garlic_onion",
+        "sugarbeet",
+        "cucurbit",
+        "tomato_pepper"
+      ],
+      "cropNames": "البطاطس، الثوم، البصل، بنجر السكر، الخضر",
+      "symptoms": "اسوداد وتعفن طري رطب بقاعدة الساق أو داخل الدرنات والأبصال يصاحبه رائحة كريهة مميزة.",
+      "resistanceTip": "تجنب التغريق وجروح التقليع والتسميد الآزوتي المفرط، ودعّم الصلابة بالكالسيوم والسيليكون وطهّر وقائياً بمركبات النحاس.",
+      "actives": [
+        {
+          "ar": "أوكسي كلوريد النحاس",
+          "en": "Copper oxychloride",
+          "moa": "FRAC-M01",
+          "role": "تطهير بكتيري وقائي",
+          "rate": "250 جم/100ل",
+          "mixId": "f_cuox"
+        },
+        {
+          "ar": "هيدروكسيد النحاس",
+          "en": "Copper hydroxide",
+          "moa": "FRAC-M01",
+          "role": "وقائي قوي ضد البكتيريا",
+          "rate": "200 جم/100ل",
+          "mixId": "f_cuhyd"
+        },
+        {
+          "ar": "جلوكونات النحاس",
+          "en": "Copper gluconate",
+          "moa": "FRAC-M01",
+          "role": "آمن على النمو الحديث",
+          "rate": "150 سم³/100ل",
+          "mixId": "f_cugluc"
+        },
+        {
+          "ar": "كاسوجاميسين",
+          "en": "Kasugamycin",
+          "moa": "FRAC-24",
+          "role": "مضاد بكتيري متخصص (وفق التسجيل المحلي)",
+          "rate": "150 سم³/100ل",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_bac_spot",
+      "cat": "bacteria",
+      "name": "التبقع البكتيري والتقرح البكتيري",
+      "sci": "Xanthomonas vesicatoria / Clavibacter michiganensis",
+      "crops": [
+        "tomato_pepper",
+        "legume"
+      ],
+      "cropNames": "الطماطم، الفلفل، الفاصوليا",
+      "symptoms": "بقع سوداء صغيرة مائية على الأوراق وبقع متقرحة مرتفعة (عين الطائر) على ثمار الطماطم والفلفل.",
+      "resistanceTip": "خلط النحاس مع المانكوزيب (فقط عند pH متعادل ~7 وبدون أحماض) أو استخدام كاسوجاميسين وباسيلس يرفع الفاعلية ضد السلالات المقاومة للنحاس.",
+      "actives": [
+        {
+          "ar": "هيدروكسيد النحاس",
+          "en": "Copper hydroxide",
+          "moa": "FRAC-M01",
+          "role": "وقائي أساسي للبكتيريا",
+          "rate": "200 جم/100ل",
+          "mixId": "f_cuhyd"
+        },
+        {
+          "ar": "أوكسي كلوريد النحاس",
+          "en": "Copper oxychloride",
+          "moa": "FRAC-M01",
+          "role": "وقائي بالملامسة",
+          "rate": "250 جم/100ل",
+          "mixId": "f_cuox"
+        },
+        {
+          "ar": "كاسوجاميسين",
+          "en": "Kasugamycin",
+          "moa": "FRAC-24",
+          "role": "مبيد بكتيري جهازي موضعي",
+          "rate": "150 سم³/100ل",
+          "mixId": ""
+        },
+        {
+          "ar": "أسيمبنزولار-S-ميثيل",
+          "en": "Acibenzolar-S-methyl",
+          "moa": "FRAC-P01",
+          "role": "محفز للمناعة المكتسبة (SAR)",
+          "rate": "حسب التوصية",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_pseudomonas",
+      "cat": "bacteria",
+      "name": "التبقع البكتيري البارد والندوة البكتيرية (الزائفة)",
+      "sci": "Pseudomonas syringae",
+      "crops": [
+        "tomato_pepper",
+        "legume",
+        "cucurbit",
+        "orchard"
+      ],
+      "cropNames": "الطماطم، البسلة، الفاصوليا، الخيار (التبقع الزاوي)، الفاكهة",
+      "symptoms": "بقع صغيرة سوداء محاطة بهالة صفراء واضحة أو بقع زاوية محصورة بين العروق تنشط في الجو البارد والرطب.",
+      "resistanceTip": "رش وقائياً بالنحاس فور توقع موجات البرد والندى أو عقب الصقيع لحماية الجروح المجهرية.",
+      "actives": [
+        {
+          "ar": "هيدروكسيد النحاس",
+          "en": "Copper hydroxide",
+          "moa": "FRAC-M01",
+          "role": "الخط الأول للوقاية",
+          "rate": "200 جم/100ل",
+          "mixId": "f_cuhyd"
+        },
+        {
+          "ar": "جلوكونات النحاس",
+          "en": "Copper gluconate",
+          "moa": "FRAC-M01",
+          "role": "حماية لطيفة على الأزهار والقرون",
+          "rate": "150 سم³/100ل",
+          "mixId": "f_cugluc"
+        },
+        {
+          "ar": "كاسوجاميسين",
+          "en": "Kasugamycin",
+          "moa": "FRAC-24",
+          "role": "عند الإصابات النشطة",
+          "rate": "150 سم³/100ل",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_common_scab",
+      "cat": "bacteria",
+      "name": "الجرب العادي في البطاطس والبنجر",
+      "sci": "Streptomyces scabies",
+      "crops": [
+        "potato",
+        "sugarbeet"
+      ],
+      "cropNames": "البطاطس، بنجر السكر",
+      "symptoms": "بقع متفلنة خشنة سطحية أو غائرة على قشرة درنات البطاطس تظهر بشدة في التربة القلوية والجافة أثناء تكوين الدرنات.",
+      "resistanceTip": "حافظ على رطوبة منتظمة للتربة خلال أول 5 أسابيع من بداية تكون الدرنات، وخفّض قلوية التربة بالكبريت الزراعي/الميكروني وسلفات النشادر وتجنب السماد البلدي الطازج.",
+      "actives": [
+        {
+          "ar": "كبريت ميكروني / زراعي",
+          "en": "Sulfur",
+          "moa": "FRAC-M02",
+          "role": "خفض pH التربة وتثبيط البكتيريا",
+          "rate": "أرضي 2-4 كجم/فدان",
+          "mixId": "f_sulfur"
+        },
+        {
+          "ar": "فلوأزينام",
+          "en": "Fluazinam",
+          "moa": "FRAC-29",
+          "role": "معاملة تربة وقائية (حيثما يُسجّل)",
+          "rate": "حسب التوصية",
+          "mixId": ""
+        },
+        {
+          "ar": "باسيلس سبتليس (حيوي)",
+          "en": "Bacillus subtilis",
+          "moa": "FRAC-BM02",
+          "role": "منافسة حيوية حول الدرنات",
+          "rate": "حسب المنتج",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_citrus_canker",
+      "cat": "bacteria",
+      "name": "تقرح الموالح البكتيري",
+      "sci": "Xanthomonas citri subsp. citri",
+      "crops": [
+        "orchard"
+      ],
+      "cropNames": "الموالح (البرتقال، الليمون، اليوسفي، الجريب فروت)",
+      "symptoms": "بثرات متفلنة بارزة محاطة بهالة صفراء على الأوراق والثمار والأفرع الغضة وتزيد مع إصابات صانعة أنفاق الموالح.",
+      "resistanceTip": "كافح صانعة أنفاق الموالح لأنها تفتح بوابات دخول للبكتيريا، ورش وقائياً بمركبات النحاس مع كل دورة نمو خضري جديدة.",
+      "actives": [
+        {
+          "ar": "هيدروكسيد النحاس",
+          "en": "Copper hydroxide",
+          "moa": "FRAC-M01",
+          "role": "وقائي أساسي للدورات الجديدة",
+          "rate": "200 جم/100ل",
+          "mixId": "f_cuhyd"
+        },
+        {
+          "ar": "أوكسي كلوريد النحاس",
+          "en": "Copper oxychloride",
+          "moa": "FRAC-M01",
+          "role": "وقائي ممتد الأثر",
+          "rate": "250 جم/100ل",
+          "mixId": "f_cuox"
+        },
+        {
+          "ar": "كبريتات النحاس الثلاثية",
+          "en": "Tribasic copper sulfate",
+          "moa": "FRAC-M01",
+          "role": "آمن نسبياً على الثمار",
+          "rate": "200 سم³/100ل",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_fireblight",
+      "cat": "bacteria",
+      "name": "اللفحة النارية البكتيرية",
+      "sci": "Erwinia amylovora",
+      "crops": [
+        "orchard"
+      ],
+      "cropNames": "الكمثرى، التفاح، السفرجل",
+      "symptoms": "اسوداد وجفاف مفاجئ للأزهار والأفرع الحديثة وانحناء قمتها كعصا الراعي كما لو كانت محترقة بالنار.",
+      "resistanceTip": "قلّم الأفرع المصابة بمسافة 30 سم أسفل الإصابة مع تطهير المقص بالكلور، واستخدم النحاس قبل التفتح وفوستيل/كاسوجاميسين حسب التوصية.",
+      "actives": [
+        {
+          "ar": "هيدروكسيد النحاس",
+          "en": "Copper hydroxide",
+          "moa": "FRAC-M01",
+          "role": "وقائي قبل تفتح الأزهار",
+          "rate": "200 جم/100ل",
+          "mixId": "f_cuhyd"
+        },
+        {
+          "ar": "فوستيل ألومنيوم",
+          "en": "Fosetyl-aluminium",
+          "moa": "FRAC-P07",
+          "role": "رفع مقاومة الأشجار (لا يخلط بالنحاس)",
+          "rate": "250 جم/100ل",
+          "mixId": "f_fosetyl"
+        },
+        {
+          "ar": "كاسوجاميسين",
+          "en": "Kasugamycin",
+          "moa": "FRAC-24",
+          "role": "بكتيري متخصص أثناء التزهير",
+          "rate": "150 سم³/100ل",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_crowngall",
+      "cat": "bacteria",
+      "name": "التدرن التاجي البكتيري",
+      "sci": "Agrobacterium tumefaciens (Rhizobium radiobacter)",
+      "crops": [
+        "orchard",
+        "tomato_pepper"
+      ],
+      "cropNames": "العنب، اللوزيات، التفاحيات، أشجار الفاكهة، الطماطم",
+      "symptoms": "أورام وتدرنات خشبية غير منتظمة عند منطقة التاج (التقاء الساق بالجذر) تعيق انتقال العصارة وتضعف النمو.",
+      "resistanceTip": "فحص الشتلات قبل الزراعة وتجنب جرح منطقة التاج أثناء العزيق واستخدام التطهير النحاسي أو المقاومة الحيوية K84.",
+      "actives": [
+        {
+          "ar": "أوكسي كلوريد النحاس",
+          "en": "Copper oxychloride",
+          "moa": "FRAC-M01",
+          "role": "تطهير الجروح والتربة المحيطة",
+          "rate": "معجون/سقي موضعي",
+          "mixId": "f_cuox"
+        },
+        {
+          "ar": "أجروباكتيريوم راديوباكتر K84",
+          "en": "Agrobacterium radiobacter",
+          "moa": "Biocontrol",
+          "role": "غمس جذور الشتلات وقائياً",
+          "rate": "حسب المنتج الحيوي",
+          "mixId": ""
+        }
+      ]
+    },
+    {
+      "id": "p_spidermite",
+      "cat": "mite_nema",
+      "name": "العنكبوت الأحمر ذو البقعتين (الأكاروس)",
+      "sci": "Tetranychus urticae",
+      "crops": [
+        "legume",
+        "strawberry",
+        "cucurbit",
+        "tomato_pepper",
+        "potato",
+        "medicinal",
+        "orchard"
+      ],
+      "cropNames": "الفاصوليا، الفراولة، الخيار، الطماطم، البطاطس، الباذنجان، البسلة، العتر",
+      "symptoms": "تبقعات صفراء دقيقة على السطح العلوي للأوراق، وخيوط عنكبوتية ناعمة أسفل الورقة مع تحولها للون البرونزي وجفافها.",
+      "resistanceTip": "أقوى استراتيجية هي الخلط أو التدوير بين مبيد للأطوار المتحركة (أبامكتين/فينبيروكسيمات/بايفينازات) ومبيد للبيض والحوريات (هيكسيثيازوكس/إيتوكسازول/سبيرودكلوفين) مع غسيل جيد لأسفل الأوراق.",
+      "actives": [
+        {
+          "ar": "أبامكتين",
+          "en": "Abamectin",
+          "moa": "IRAC-6",
+          "role": "أطوار متحركة (رش عصراً)",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_abam"
+        },
+        {
+          "ar": "هيكسيثيازوكس",
+          "en": "Hexythiazox",
+          "moa": "IRAC-10A",
+          "role": "بيض وحوريات (يتآزر مع أبامكتين)",
+          "rate": "50 جم/100ل",
+          "mixId": "c_hexy"
+        },
+        {
+          "ar": "سبيرودكلوفين",
+          "en": "Spirodiclofen",
+          "moa": "IRAC-23",
+          "role": "جميع الأطوار والبيض",
+          "rate": "40 سم³/100ل",
+          "mixId": "c_spirod"
+        },
+        {
+          "ar": "فينبيروكسيمات",
+          "en": "Fenpyroximate",
+          "moa": "IRAC-21A",
+          "role": "صدمة سريعة للأطوار المتحركة",
+          "rate": "50 سم³/100ل",
+          "mixId": "c_fenpy"
+        },
+        {
+          "ar": "بايفينازات",
+          "en": "Bifenazate",
+          "moa": "IRAC-20D",
+          "role": "آمن على المفترسات (pH < 6.8)",
+          "rate": "40 سم³/100ل",
+          "mixId": "c_bifenaz"
+        },
+        {
+          "ar": "إيتوكسازول",
+          "en": "Etoxazole",
+          "moa": "IRAC-10B",
+          "role": "مانع فقس وانسلاخ",
+          "rate": "35 سم³/100ل",
+          "mixId": "c_etox"
+        }
+      ]
+    },
+    {
+      "id": "p_rustmite",
+      "cat": "mite_nema",
+      "name": "الحلم الدودي وأكاروس الصدأ (أكاروس الثوم والبصل والطماطم والموالح)",
+      "sci": "Aculops lycopersici / Aceria tulipae / Phyllocoptruta oleivora",
+      "crops": [
+        "tomato_pepper",
+        "garlic_onion",
+        "orchard"
+      ],
+      "cropNames": "الطماطم، الثوم (أكاروس البصل/الثوم)، الموالح، المانجو",
+      "symptoms": "في الثوم والبصل (Aceria tulipae): التواء وتقوس وانحشار الأوراق الحديثة في القلب (Leaf twisting & pig-tailing) مع تخطيط وموزايك أصفر طولي موازٍ للعروق وذبول الفصوص بالتخزين. في الطماطم والموالح: تحول السيقان والأوراق للون البرونزي الصدئ اللامع.",
+      "resistanceTip": "للحلم الدودي في الثوم: خلط أبامكتين 1.8% (40 سم³/100ل) أو سبيرودكلوفين أو كلورفينابير مع مادة ناشرة سيليكونية (أورجانوسيليكون) لاختراق القلوب الملتفة، أو رش الكبريت الميكروني 80% منفرداً تحت 30°م.",
+      "actives": [
+        {
+          "ar": "كبريت ميكروني 80%",
+          "en": "Sulfur",
+          "moa": "FRAC-M02",
+          "role": "وقائي وعلاجي ممتاز (تحت 30°م)",
+          "rate": "250 جم/100ل",
+          "mixId": "f_sulfur"
+        },
+        {
+          "ar": "أبامكتين",
+          "en": "Abamectin",
+          "moa": "IRAC-6",
+          "role": "سريع وفعّال جداً",
+          "rate": "40 سم³/100ل",
+          "mixId": "i_abam"
+        },
+        {
+          "ar": "سبيرودكلوفين",
+          "en": "Spirodiclofen",
+          "moa": "IRAC-23",
+          "role": "حماية ممتدة",
+          "rate": "40 سم³/100ل",
+          "mixId": "c_spirod"
+        },
+        {
+          "ar": "كلورفينابير",
+          "en": "Chlorfenapyr",
+          "moa": "IRAC-13",
+          "role": "عالي الكفاءة",
+          "rate": "50 سم³/100ل",
+          "mixId": "c_chlorf"
+        }
+      ]
+    },
+    {
+      "id": "p_rootknot",
+      "cat": "mite_nema",
+      "name": "نيماتودا تعقد الجذور",
+      "sci": "Meloidogyne incognita / Meloidogyne javanica",
+      "crops": [
+        "tomato_pepper",
+        "potato",
+        "sugarbeet",
+        "cucurbit",
+        "legume",
+        "orchard",
+        "strawberry"
+      ],
+      "cropNames": "الطماطم، البطاطس، بنجر السكر، الخيار، الفاصوليا، العنب، الفراولة، الموز",
+      "symptoms": "تورمات وعقد واضحة على الجذور (ودرنات البطاطس)، تقزم واصفرار وذبول النباتات ظهراً رغم توفر الرطوبة.",
+      "resistanceTip": "استخدم فلوبيرام (فيلوم) أو فوستيازيت أو أوكساميل بالحقن الأرضي المبكر مع مادة عضوية ومنشطات تجذير، وراعِ فترة الأمان بدقة.",
+      "actives": [
+        {
+          "ar": "فلوبيرام",
+          "en": "Fluopyram",
+          "moa": "FRAC-7 / Nema",
+          "role": "نيماتودي حديث عالي الأمان والفاعلية",
+          "rate": "250 سم³/فدان",
+          "mixId": "f_fluop"
+        },
+        {
+          "ar": "فوستيازيت",
+          "en": "Fosthiazate",
+          "moa": "IRAC-1B",
+          "role": "معاملة تربة قوية قبل/بعد الشتل",
+          "rate": "1-1.5 لتر/فدان",
+          "mixId": ""
+        },
+        {
+          "ar": "أوكساميل",
+          "en": "Oxamyl",
+          "moa": "IRAC-1A",
+          "role": "جهازي للنيماتودا (شديد السمية - احذر)",
+          "rate": "1.5-2 لتر/فدان",
+          "mixId": ""
+        },
+        {
+          "ar": "أبامكتين (حقن أرضي)",
+          "en": "Abamectin",
+          "moa": "IRAC-6",
+          "role": "حقن مع الري بالتنقيط",
+          "rate": "500 سم³/فدان",
+          "mixId": "i_abam"
+        }
+      ]
+    },
+    {
+      "id": "p_stem_nema",
+      "cat": "mite_nema",
+      "name": "نيماتودا الساق والأبصال (الثوم والبصل)",
+      "sci": "Ditylenchus dipsaci",
+      "crops": [
+        "garlic_onion",
+        "legume"
+      ],
+      "cropNames": "الثوم، البصل، الفول البلدي",
+      "symptoms": "تضخم والتواء قاعدة الساق والأوراق، وتشقق وانفجار الأبصال/فصوص الثوم وتحللها الجاف.",
+      "resistanceTip": "الوقاية باختيار تقاوي سليمة ودورة زراعية 3 سنوات، ومعاملة الفصوص والحقن المبكر بفلوبيرام أو أوكساميل.",
+      "actives": [
+        {
+          "ar": "فلوبيرام",
+          "en": "Fluopyram",
+          "moa": "FRAC-7 / Nema",
+          "role": "حقن تربة مبكر",
+          "rate": "250 سم³/فدان",
+          "mixId": "f_fluop"
+        },
+        {
+          "ar": "أوكساميل",
+          "en": "Oxamyl",
+          "moa": "IRAC-1A",
+          "role": "معاملة أرضية مبكرة فقط",
+          "rate": "1.5 لتر/فدان",
+          "mixId": ""
+        },
+        {
+          "ar": "فوستيازيت",
+          "en": "Fosthiazate",
+          "moa": "IRAC-1B",
+          "role": "وقائي بالتربة",
+          "rate": "1 لتر/فدان",
+          "mixId": ""
+        }
+      ]
+    }
+  ]
+}
