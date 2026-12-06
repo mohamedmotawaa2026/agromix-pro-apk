@@ -1,0 +1,49 @@
+name: Build AgroMixPro APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Unzip v6.7 Project Cleanly
+        run: |
+          rm -rf build_src
+          mkdir -p build_src
+          unzip -o "AgroMixPro_v6.7_APK_Project.zip" -d build_src
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+
+      - name: Build Release APK
+        working-directory: build_src
+        run: gradle assembleRelease --no-daemon
+
+      - name: Prepare APK Asset
+        run: |
+          APK_PATH=$(find build_src/app/build/outputs/apk/release -name "*.apk" | head -n 1)
+          cp "$APK_PATH" AgroMixPro-v6.7.0.apk
+
+      - name: Create Release and Upload APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v6.7.0
+          name: AgroMixPro v6.7.0
+          files: AgroMixPro-v6.7.0.apk
